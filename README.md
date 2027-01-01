@@ -16,7 +16,7 @@ No Xcode or Android Studio needed to start.
 ## Run it
 
 ```bash
-git clone <this repo URL>
+git clone https://github.com/dimgord/rn-hello-world.git
 cd rn-hello-world
 npm install
 npx expo start

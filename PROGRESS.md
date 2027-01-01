@@ -1,5 +1,11 @@
 # Progress
 
+## Rev 2 — 1.0.0 (2026-12-31)
+
+README: the clone command had the placeholder `<this repo URL>`; it now has the real address `https://github.com/dimgord/rn-hello-world.git`, so a newcomer can copy the line as is. The repo went public on GitHub after Rev 1.
+
+Files: `README.md`, `version.md`, `version.ts`, `PROGRESS.md`. Version stays 1.0.0, revision 2 (shown as v1.0.0.2, iOS buildNumber 2, Android versionCode 2).
+
 ## Rev 1 — 1.0.0 (2026-12-31)
 
 First version: a Hello World starter for learning React Native.
