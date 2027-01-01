@@ -1,0 +1,48 @@
+# https://taskfile.dev
+version: '3'
+
+tasks:
+  install:
+    desc: Install dependencies
+    cmds: [npm install]
+
+  start:
+    desc: Start the dev server (scan the QR code with Expo Go)
+    aliases: [run]
+    cmds: [npx expo start]
+
+  ios:
+    desc: Open in the iOS Simulator (needs Xcode) or Expo Go on an iPhone
+    cmds: [npx expo start --ios]
+
+  android:
+    desc: Open in the Android emulator (needs Android Studio) or a connected phone
+    cmds: [npx expo start --android]
+
+  web:
+    desc: Run the app in the browser
+    cmds: [npx expo start --web]
+
+  typecheck:
+    desc: TypeScript check
+    cmds: [npx tsc --noEmit]
+
+  lint:
+    desc: ESLint
+    cmds: [npx expo lint]
+
+  build:web:
+    desc: Static web build into dist/
+    cmds: [npx expo export --platform web]
+
+  version:sync:
+    desc: Copy version.md into version.ts and package.json
+    cmds: [node scripts/sync-version.js]
+
+  check:
+    desc: All checks (run before a commit)
+    cmds:
+      - task: version:sync
+      - task: typecheck
+      - task: lint
+      - task: build:web

@@ -1,8 +1,7 @@
 {
   "expo": {
-    "name": "rn-hello-world",
+    "name": "Hello World",
     "slug": "rn-hello-world",
-    "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
